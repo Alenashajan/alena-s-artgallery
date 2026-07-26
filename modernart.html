@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Art Showcase</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    background:#f4f1ea;
+    color:#333;
+}
+
+nav{
+    background:#2c3e50;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#f39c12;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:90px 20px;
+}
+
+header h1{
+    font-size:50px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:22px;
+}
+
+.container{
+    width:85%;
+    margin:40px auto;
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.main-img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:30px;
+}
+
+h2{
+    color:#2c3e50;
+    margin-top:25px;
+    margin-bottom:15px;
+}
+
+.info{
+    margin:12px 0;
+    font-size:18px;
+}
+
+ul{
+    margin-left:30px;
+    line-height:2;
+}
+
+.gallery{
+    display:flex;
+    gap:20px;
+    margin-top:30px;
+    flex-wrap:wrap;
+}
+
+.gallery img{
+    width:31%;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.button{
+    display:inline-block;
+    margin-top:35px;
+    padding:12px 30px;
+    background:#e67e22;
+    color:white;
+    text-decoration:none;
+    border-radius:6px;
+    font-size:18px;
+}
+
+.button:hover{
+    background:#d35400;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.gallery img{
+width:100%;
+}
+
+header h1{
+font-size:35px;
+}
+
+.container{
+width:95%;
+}
+
+}
+</style>
+
+</head>
+<body>
+
+<nav>
+<a href="homepage.html">Home</a>
+<a href="gallery.html">Gallery</a>
+<a href="artists.html">Artists</a>
+<a href="exhibitions.html">Exhibitions</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<header>
+
+<h1>Modern Art Showcase</h1>
+
+<p>Experience the Beauty of Contemporary Creativity</p>
+
+</header>
+
+<div class="container">
+
+<img class="main-img"
+src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?auto=format&fit=crop&w=1600&q=80">
+
+<h2>About the Exhibition</h2>
+
+<p class="info">
+The Modern Art Showcase celebrates the creativity and innovation of
+contemporary artists from around the world. Visitors can explore
+abstract paintings, colorful installations, mixed-media artworks,
+and digital creations that challenge traditional artistic styles.
+</p>
+
+<p class="info">
+The exhibition highlights the evolution of modern art through unique
+techniques, bold colors, and imaginative storytelling.
+</p>
+
+<h2>Exhibition Details</h2>
+
+<p class="info"><strong>📅 Date:</strong> August 10 – August 30, 2026</p>
+
+<p class="info"><strong>📍 Venue:</strong> Grand Art Gallery, Main Exhibition Hall</p>
+
+<p class="info"><strong>🕒 Time:</strong> 10:00 AM – 7:00 PM</p>
+
+<p class="info"><strong>🎟 Entry Fee:</strong> Adults – $10 | Students – $5 | Children under 12 – Free</p>
+
+<h2>Highlights</h2>
+
+<ul>
+<li>Over 70 Modern Art Paintings</li>
+<li>Interactive Digital Art Installations</li>
+<li>Live Painting Demonstrations</li>
+<li>Guided Gallery Tours</li>
+<li>Meet & Greet with Contemporary Artists</li>
+<li>Photography Zone</li>
+<li>Art Workshops for Beginners</li>
+</ul>
+
+<h2>Featured Works</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=600&q=80">
+
+<img src="https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?auto=format&fit=crop&w=600&q=80">
+
+<img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=600&q=80">
+
+</div>
+
+<h2>Visitor Information</h2>
+
+<p class="info">
+Visitors are encouraged to take photographs (without flash),
+participate in interactive sessions, and attend artist talks held
+every Saturday and Sunday at 3:00 PM.
+</p>
+
+<a href="exhibitions.html" class="button">← Back to Exhibitions</a>
+
+</div>
+
+<footer>
+
+<h3>Art Gallery</h3>
+
+<p>Discover • Experience • Inspire</p>
+
+<p>© 2026 Art Gallery. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>

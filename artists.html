@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title style="font-family: 'Times New Roman', Times, serif;">Artists | Art Gallery</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#F8F5F0;
+}
+
+/* Header */
+
+header{
+    background:#2C2C2C;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 8%;
+}
+
+.logo{
+    font-size:30px;
+    font-weight:bold;
+    color:#C9A227;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#C9A227;
+}
+
+/* Banner */
+
+.banner{
+    height:250px;
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+}
+
+.banner h1{
+    font-size:50px;
+}
+
+/* Artists */
+
+.container{
+    width:90%;
+    margin:50px auto;
+}
+
+.container h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#2C2C2C;
+}
+
+.artist-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.artist-card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 8px 18px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.artist-card:hover{
+    transform:translateY(-8px);
+}
+
+.artist-card img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+}
+
+.content{
+    padding:20px;
+}
+
+.content h3{
+    color:#2C2C2C;
+}
+
+.style{
+    color:#C9A227;
+    font-weight:bold;
+    margin:10px 0;
+}
+
+.content p{
+    color:#666;
+    line-height:1.5;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    background:#C9A227;
+    color:white;
+    text-decoration:none;
+    padding:10px 18px;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#A67C00;
+}
+
+/* Footer */
+
+footer{
+    background:#2C2C2C;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div style="font-family: 'Times New Roman', Times, serif;"class="logo">Art Gallery</div>
+
+<nav>
+<a style="font-family: 'Times New Roman', Times, serif;" href="index.html">Home</a>
+<a style="font-family: 'Times New Roman', Times, serif;"href="gallery.html">Gallery</a>
+<a style="font-family: 'Times New Roman', Times, serif;"href="artists.html">Artists</a>
+<a style="font-family: 'Times New Roman', Times, serif;"href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="banner">
+<h1 style="font-family: 'Times New Roman', Times, serif;">Meet Our Artists</h1>
+</section>
+
+<div class="container">
+
+<h2 style="font-family: 'Times New Roman', Times, serif;">Featured Artists</h2>
+
+<div class="artist-grid">
+
+<div class="artist-card">
+<img src="2.jpg" alt="">
+<div class="content">
+<h3 style="font-family: 'Times New Roman', Times, serif;">Emma Wilson</h3>
+<p style="font-family: 'Times New Roman', Times, serif;"class="style">Abstract Artist</p>
+<p style="font-family: 'Times New Roman', Times, serif;">Emma creates vibrant abstract paintings inspired by emotions and imagination.</p>
+<a href="art1.html" class="btn">View Profile</a>
+</div>
+</div>
+
+<div class="artist-card">
+<img src="3.webp" alt="">
+<div class="content">
+<h3 style="font-family: 'Times New Roman', Times, serif;">James Carter</h3>
+<p style="font-family: 'Times New Roman', Times, serif;"class="style">Landscape Artist</p>
+<p style="font-family: 'Times New Roman', Times, serif;">James is known for breathtaking landscapes capturing the beauty of nature.</p>
+<a href="james.html" class="btn">View Profile</a>
+</div>
+</div>
+
+<div class="artist-card">
+<img src="6.jpg" alt="">
+<div class="content">
+<h3 style="font-family: 'Times New Roman', Times, serif;">Sophia Lee</h3>
+<p style="font-family: 'Times New Roman', Times, serif;" class="style">Nature Artist</p>
+<p style="font-family: 'Times New Roman', Times, serif;">Sophia's paintings celebrate forests, rivers, flowers, and wildlife.</p>
+<a href="sophia.html" class="btn">View Profile</a>
+</div>
+</div>
+
+<div class="artist-card">
+<img src="7.jpg" alt="">
+<div class="content">
+<h3 style="font-family: 'Times New Roman', Times, serif;">Olivia Brown</h3>
+<p style="font-family: 'Times New Roman', Times, serif;" class="style">Seascape Artist</p>
+<p style="font-family: 'Times New Roman', Times, serif;">Olivia specializes in realistic ocean scenes and coastal landscapes.</p>
+<a href="olivia.html" class="btn">View Profile</a>
+</div>
+</div>
+
+<div class="artist-card">
+<img src="4.webp" alt="">
+<div class="content">
+<h3 style="font-family: 'Times New Roman', Times, serif;">Michael Smith</h3>
+<p style="font-family: 'Times New Roman', Times, serif;"class="style">Modern Artist</p>
+<p style="font-family: 'Times New Roman', Times, serif;">Michael combines urban life with colorful contemporary artistic styles.</p>
+<a href="michael.html" class="btn">View Profile</a>
+</div>
+</div>
+
+<div class="artist-card">
+<img src="5.webp" alt="">
+<div class="content">
+<h3 style="font-family: 'Times New Roman', Times, serif;">Sarah Johnson</h3>
+<p style="font-family: 'Times New Roman', Times, serif;" class="style">Portrait Artist</p>
+<p style="font-family: 'Times New Roman', Times, serif;">Sarah creates expressive portraits that capture human emotions beautifully.</p>
+<a href="sarah.html" class="btn">View Profile</a>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p style="font-family: 'Times New Roman', Times, serif;">&copy; 2026 Art Gallery | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>

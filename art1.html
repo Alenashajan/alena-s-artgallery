@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Emma Wilson | Artist Profile</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#F8F5F0;
+    color:#333;
+}
+
+/* Header */
+
+header{
+    background:#2C2C2C;
+    color:white;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#C9A227;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    color:#C9A227;
+}
+
+/* Profile */
+
+.profile{
+    width:90%;
+    max-width:1100px;
+    margin:50px auto;
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+
+.profile img{
+    width:350px;
+    border-radius:12px;
+}
+
+.details{
+    flex:1;
+}
+
+.details h1{
+    color:#2C2C2C;
+    margin-bottom:10px;
+}
+
+.speciality{
+    color:#C9A227;
+    font-weight:bold;
+    font-size:18px;
+    margin-bottom:20px;
+}
+
+.details p{
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+.info{
+    margin-top:20px;
+}
+
+.info p{
+    margin:8px 0;
+}
+
+/* Featured Works */
+
+.works{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+}
+
+.works h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 10px rgba(0,0,0,.15);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.card h3{
+    padding:15px;
+    text-align:center;
+}
+
+/* Button */
+
+.button{
+    text-align:center;
+    margin:40px;
+}
+
+.button a{
+    background:#C9A227;
+    color:white;
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:5px;
+}
+
+.button a:hover{
+    background:#A67C00;
+}
+
+/* Footer */
+
+footer{
+    background:#2C2C2C;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">Art Gallery</div>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="gallery.html">Gallery</a>
+<a href="artists.html">Artists</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+</header>
+
+<section class="profile">
+
+<img src="2.jpg" alt="Emma Wilson">
+
+<div class="details">
+
+<h1>Emma Wilson</h1>
+
+<p class="speciality">Abstract Artist</p>
+
+<p>
+Emma Wilson is a contemporary abstract artist known for her vibrant use of color,
+bold brushstrokes, and expressive compositions. Her artwork reflects emotions,
+dreams, and imagination, encouraging viewers to interpret each painting in their
+own unique way.
+</p>
+
+<p>
+Over the past decade, Emma has exhibited her work in national and international
+art galleries. Her paintings are part of private collections across Europe,
+North America, and Asia.
+</p>
+
+<div class="info">
+<p><strong>Experience:</strong> 12 Years</p>
+<p><strong>Nationality:</strong> British</p>
+<p><strong>Specialization:</strong> Abstract Painting</p>
+<p><strong>Exhibitions:</strong> 30+ International Shows</p>
+<p><strong>Awards:</strong> Contemporary Art Excellence Award (2024)</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="works">
+
+<h2>Featured Artworks</h2>
+
+<div class="gallery">
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=201">
+<h3>Abstract Dreams</h3>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=202">
+<h3>Color Symphony</h3>
+</div>
+
+<div class="card">
+<img src="https://picsum.photos/400/300?random=203">
+<h3>Infinite Thoughts</h3>
+</div>
+
+</div>
+
+</section>
+
+<div class="button">
+<a href="artists.html">← Back to Artists</a>
+</div>
+
+<footer>
+
+<p>&copy; 2026 Art Gallery | All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>

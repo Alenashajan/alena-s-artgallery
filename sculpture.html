@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sculpture Exhibition</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    background:#f4f1ea;
+    color:#333;
+}
+
+nav{
+    background:#2c3e50;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#f39c12;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:90px 20px;
+}
+
+header h1{
+    font-size:50px;
+}
+
+header p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+.container{
+    width:85%;
+    margin:40px auto;
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.main-img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:30px;
+}
+
+h2{
+    color:#2c3e50;
+    margin:20px 0;
+}
+
+.info{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+ul{
+    margin-left:30px;
+    line-height:2;
+    font-size:18px;
+}
+
+.gallery{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.gallery img{
+    width:31%;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.button{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 28px;
+    background:#e67e22;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:18px;
+}
+
+.button:hover{
+    background:#d35400;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.gallery img{
+    width:100%;
+}
+
+header h1{
+    font-size:36px;
+}
+
+.container{
+    width:95%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="homepage.html">Home</a>
+<a href="gallery.html">Gallery</a>
+<a href="artists.html">Artists</a>
+<a href="exhibitions.html">Exhibitions</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<header>
+
+<h1>Sculpture Exhibition</h1>
+
+<p>Discover the Beauty of Three-Dimensional Art</p>
+
+</header>
+
+<div class="container">
+
+<img class="main-img"
+src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1600&q=80"
+alt="Sculpture Exhibition">
+
+<h2>About the Exhibition</h2>
+
+<p class="info">
+The Sculpture Exhibition presents an extraordinary collection of sculptures created by talented artists from around the world. Featuring works carved from marble, bronze, wood, stone, and recycled materials, this exhibition celebrates creativity and craftsmanship.
+</p>
+
+<p class="info">
+Each sculpture tells a unique story through shape, texture, and form, allowing visitors to experience art from every angle.
+</p>
+
+<h2>Exhibition Details</h2>
+
+<p class="info"><strong>📅 Date:</strong> October 1 – October 20, 2026</p>
+
+<p class="info"><strong>📍 Venue:</strong> Heritage Sculpture Hall</p>
+
+<p class="info"><strong>🕒 Time:</strong> 10:00 AM – 7:00 PM</p>
+
+<p class="info"><strong>🎟 Entry Fee:</strong> Adults – $12 | Students – $6 | Children – Free</p>
+
+<h2>Highlights</h2>
+
+<ul>
+<li>Over 80 Sculptures from International Artists</li>
+<li>Marble, Bronze, Wood and Stone Collections</li>
+<li>Live Stone-Carving Demonstrations</li>
+<li>Interactive 3D Sculpture Displays</li>
+<li>Guided Museum Tours</li>
+<li>Sculpture-Making Workshops</li>
+<li>Artist Meet & Greet Sessions</li>
+</ul>
+
+<h2>Featured Sculptures</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=600&q=80" alt="Marble Sculpture">
+
+<img src="https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=600&q=80" alt="Bronze Sculpture">
+
+<img src="https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?auto=format&fit=crop&w=600&q=80" alt="Modern Sculpture">
+
+</div>
+
+<h2>Visitor Information</h2>
+
+<p class="info">
+Visitors can enjoy guided tours led by expert curators, participate in hands-on sculpture workshops, and attend live demonstrations by professional sculptors. Photography is permitted without flash.
+</p>
+
+<a href="exhibitions.html" class="button">← Back to Exhibitions</a>
+
+</div>
+
+<footer>
+
+<h3>Art Gallery</h3>
+
+<p>Where Creativity Takes Shape</p>
+
+<p>© 2026 Art Gallery. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>

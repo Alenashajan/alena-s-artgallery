@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photography Masters Exhibition</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    background:#f4f1ea;
+    color:#333;
+}
+
+nav{
+    background:#2c3e50;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#f39c12;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.5),rgba(0,0,0,.5)),
+    url("https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:90px 20px;
+}
+
+header h1{
+    font-size:50px;
+}
+
+header p{
+    font-size:22px;
+    margin-top:10px;
+}
+
+.container{
+    width:85%;
+    margin:40px auto;
+    background:white;
+    padding:35px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+}
+
+.main-img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:30px;
+}
+
+h2{
+    color:#2c3e50;
+    margin:20px 0;
+}
+
+.info{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:15px;
+}
+
+ul{
+    margin-left:30px;
+    line-height:2;
+    font-size:18px;
+}
+
+.gallery{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+.gallery img{
+    width:31%;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.gallery img:hover{
+    transform:scale(1.05);
+}
+
+.button{
+    display:inline-block;
+    margin-top:30px;
+    padding:12px 28px;
+    background:#e67e22;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+    font-size:18px;
+}
+
+.button:hover{
+    background:#d35400;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+
+.gallery img{
+    width:100%;
+}
+
+header h1{
+    font-size:36px;
+}
+
+.container{
+    width:95%;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+<a href="homepage.html">Home</a>
+<a href="gallery.html">Gallery</a>
+<a href="artists.html">Artists</a>
+<a href="exhibitions.html">Exhibitions</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<header>
+
+<h1>Photography Masters Exhibition</h1>
+
+<p>Capturing Life Through the Lens</p>
+
+</header>
+
+<div class="container">
+
+<img class="main-img"
+src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1600&q=80"
+alt="Photography Exhibition">
+
+<h2>About the Exhibition</h2>
+
+<p class="info">
+The Photography Masters Exhibition showcases exceptional photographs from internationally recognized photographers. The collection features breathtaking landscapes, wildlife, architecture, street photography, portraits, and cultural moments captured from around the world.
+</p>
+
+<p class="info">
+Every photograph tells a unique story, highlighting the beauty of nature, human emotions, and everyday life through the creative vision of skilled photographers.
+</p>
+
+<h2>Exhibition Details</h2>
+
+<p class="info"><strong>📅 Date:</strong> November 12 – November 30, 2026</p>
+
+<p class="info"><strong>📍 Venue:</strong> Vision Photography Gallery</p>
+
+<p class="info"><strong>🕒 Time:</strong> 9:30 AM – 6:30 PM</p>
+
+<p class="info"><strong>🎟 Entry Fee:</strong> Adults – $10 | Students – $5 | Children – Free</p>
+
+<h2>Highlights</h2>
+
+<ul>
+<li>Over 100 Award-Winning Photographs</li>
+<li>Wildlife & Nature Photography</li>
+<li>Portrait and Street Photography</li>
+<li>Black & White Photography Collection</li>
+<li>Travel Photography Showcase</li>
+<li>Photography Workshops</li>
+<li>Meet Professional Photographers</li>
+</ul>
+
+<h2>Featured Photographs</h2>
+
+<div class="gallery">
+
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80" alt="Landscape">
+
+<img src="https://images.unsplash.com/photo-1508672019048-805c876b67e2?auto=format&fit=crop&w=600&q=80" alt="Portrait">
+
+<img src="https://images.unsplash.com/photo-1470770903676-69b98201ea1c?auto=format&fit=crop&w=600&q=80" alt="Wildlife">
+
+</div>
+
+<h2>Visitor Information</h2>
+
+<p class="info">
+Visitors can attend photography talks, learn editing techniques from professionals, participate in live camera demonstrations, and explore interactive digital galleries. Photography is encouraged in designated exhibition areas.
+</p>
+
+<a href="exhibitions.html" class="button">← Back to Exhibitions</a>
+
+</div>
+
+<footer>
+
+<h3>Art Gallery</h3>
+
+<p>Capturing Moments • Inspiring Creativity</p>
+
+<p>© 2026 Art Gallery. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>

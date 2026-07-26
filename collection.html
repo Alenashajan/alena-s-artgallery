@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Explore Collection | Art Gallery</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+body{
+    background:#f4f1ea;
+}
+
+nav{
+    background:#2c3e50;
+    padding:15px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 18px;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#f39c12;
+}
+
+header{
+    background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+    url("https://images.unsplash.com/photo-1518998053901-5348d3961a04?auto=format&fit=crop&w=1600&q=80");
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:50px;
+}
+
+header p{
+    margin-top:10px;
+    font-size:22px;
+}
+
+.container{
+    width:90%;
+    margin:40px auto;
+}
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,.2);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.content{
+    padding:20px;
+}
+
+.content h2{
+    color:#2c3e50;
+    margin-bottom:10px;
+}
+
+.content p{
+    line-height:1.7;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    background:#e67e22;
+    color:white;
+    text-decoration:none;
+    padding:10px 20px;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#d35400;
+}
+
+footer{
+    background:#2c3e50;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+
+</style>
+
+</head>
+<body>
+
+<nav>
+<a href="homepage.html">Home</a>
+<a href="gallery.html">Gallery</a>
+<a href="artists.html">Artists</a>
+<a href="collection.html">Collections</a>
+<a href="exhibitions.html">Exhibitions</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<header>
+
+<h1>Explore Our Collection</h1>
+
+<p>Discover timeless masterpieces from different artistic styles.</p>
+
+</header>
+
+<div class="container">
+
+<div class="gallery">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?auto=format&fit=crop&w=600&q=80">
+<div class="content">
+<h2>Modern Art</h2>
+<p>Bold colors, abstract forms, and contemporary creativity.</p>
+<a href="gallery.html" class="btn">View Collection</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=600&q=80">
+<div class="content">
+<h2>Landscape Art</h2>
+<p>Beautiful mountains, forests, rivers, and scenic views.</p>
+<a href="gallery.html" class="btn">View Collection</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=600&q=80">
+<div class="content">
+<h2>Sculptures</h2>
+<p>Elegant marble, bronze, and wooden masterpieces.</p>
+<a href="gallery.html" class="btn">View Collection</a>
+</div>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=600&q=80">
+<div class="content">
+<h2>Photography</h2>
+<p>Captivating photographs capturing nature and culture.</p>
+<a href="gallery.html" class="btn">View Collection</a>
+</div>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+
+<h2>Art Gallery</h2>
+
+<p>Explore • Discover • Appreciate</p>
+
+<p>© 2026 Art Gallery. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>
